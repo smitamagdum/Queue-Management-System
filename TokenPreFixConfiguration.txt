@@ -1,0 +1,91 @@
+https://localhost:44363/api/Account/TokenPrefix/Create
+{
+ 
+  "CategoryId": 2,
+  "SubCategoryId": 3,
+  "Prefix": "sample string 4",
+  "InitializeNo": 5,
+  "ResetTypeId": 7,
+  "LastResetDate": "2025-11-26T12:55:52.9554689+05:30"
+}
+
+GET /api/Account/TokenPrefix/Get/5
+{
+  "Id": 5,
+  "CategoryId": 1,
+  "SubCategoryId": 3,
+  "Prefix": "EMR",
+  "InitializeNo": 1,
+  "CurrentNo": 55,
+"ResetTypeId": 7,
+  "ResetType": "Weekly",
+  "LastResetDate": "2025-01-24T09:55:00"
+}
+
+
+GET /api/Account/TokenPrefixGetAll
+[
+  {
+    "Id": 1,
+    "CategoryId": 2,
+    "SubCategoryId": 5,
+    "Prefix": "OPD",
+    "InitializeNo": 1,
+    "CurrentNo": 12,
+"ResetTypeId": 7,
+    "ResetType": "Daily",
+    "LastResetDate": "2025-01-26T10:22:32"
+  },
+  {
+    "Id": 2,
+    "CategoryId": null,
+    "SubCategoryId": null,
+    "Prefix": "LAB",
+    "InitializeNo": 100,
+    "CurrentNo": 145,
+"ResetTypeId": 7,
+    "ResetType": "Monthly",
+    "LastResetDate": "2025-01-01T00:00:00"
+  }
+]
+
+
+PUT /api/Account/TokenPrefix/Update
+{
+  "Id": 1,
+  "CategoryId": 2,
+  "SubCategoryId": 3,
+  "Prefix": "sample string 4",
+  "InitializeNo": 5,
+  "CurrentNo": 6,
+  "ResetTypeId": 7,
+  "LastResetDate": "2025-11-26T12:57:36.3280132+05:30"
+}
+
+GET /api/Account/TokenPrefix/Generate/2/1
+
+{
+    "GeneratedNumber": "OPD_2",
+    "RunningNo": 2
+}
+
+
+//--------------------------------------------------------
+Patient Token generation
+POST /api/Patient/generateToken
+
+Payload
+{
+  "CategoryId": 2,
+  "SubCategoryId": 1,
+  "MobileNumber": "8966895256",
+  "DeliveryMethod": "SMS"
+}
+
+Response
+{
+    "Token": "OPD_0005",
+    "CounterId": 1,
+    "Delivery": "SMS",
+    "Message": "Token generated successfully"
+}

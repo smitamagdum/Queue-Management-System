@@ -1,0 +1,16 @@
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\bin\Debug\HospitalQueueSystemLog.dll
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\bin\Debug\HospitalQueueSystemLog.pdb
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\bin\Debug\AWSSDK.Core.dll
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\bin\Debug\AWSSDK.S3.dll
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\bin\Debug\log4net.dll
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\bin\Debug\System.Configuration.ConfigurationManager.dll
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\bin\Debug\AWSSDK.Core.pdb
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\bin\Debug\AWSSDK.Core.xml
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\bin\Debug\AWSSDK.S3.pdb
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\bin\Debug\AWSSDK.S3.xml
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\bin\Debug\System.Configuration.ConfigurationManager.xml
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\obj\Debug\HospitalQueueSystemLog.csproj.AssemblyReference.cache
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\obj\Debug\HospitalQueueSystemLog.csproj.CoreCompileInputs.cache
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\obj\Debug\HospitalQueueSystemLog.csproj.CopyComplete
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\obj\Debug\HospitalQueueSystemLog.dll
+E:\SMAKETProject\HospitalQueueSystemAPI\HospitalQueueSystemLog\obj\Debug\HospitalQueueSystemLog.pdb

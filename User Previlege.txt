@@ -1,0 +1,233 @@
+User Create
+https://localhost:44363/api/Account/createuser
+{
+  
+  "FirstName": "CounterSM",
+  "UserType": 3,
+  "EmailId": "yixivir419@okcdeals.com",
+  "Username": "CounterSM24",
+  "Password": "CounterSM@14",
+  "EmployeeID":"CN_02"
+}
+
+Response
+{
+    "NewUserId": "0330B3",
+    "ExistUsers": [],
+    "CompState": 1
+}
+
+
+
+User Previlege
+
+POST-https://localhost:44363/api/Account/UserPrevilege/create
+Payload
+{
+  "UserId": "0330B3",
+  "CategoryId": 2,
+  "SubCategories": [
+    {
+      "SubCategoryId": 1,
+      "Counters": [
+        {
+          "CounterId": 1
+        }
+      ]
+    }
+  ]
+}
+
+
+
+PUT -https://localhost:44363/api/Account/UserPrevilege/update
+Payload
+{
+  "UserId": "0330B3",
+  "CategoryId": 2,
+  "SubCategories": [
+    {
+      "SubCategoryId": 1,
+      "Counters": [
+        {
+          "CounterId": 1
+        }
+      ]
+    }
+  ]
+}
+
+Get -https://localhost:44363/api/Account/UserPrevilege/all
+Response
+[
+    {
+        "UserId": "781362",
+        "UserType": "Counter",
+        "Name": "CounterPerson",
+        "EmployeeID": "CO_01",
+        "Categories": [
+            {
+                "Id": 3,
+                "CategoryId": "2",
+                "CategoryName": "Cardology",
+                "SubCategories": [
+                    {
+                        "Id": 4,
+                        "SubCategoryId": "2",
+                        "SubCategoryName": "MRI",
+                        "Counters": [
+                            {
+                                "Id": 6,
+                                "CounterId": "3",
+                                "CounterName": "Counter 1"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "UserId": "475CDA",
+        "UserType": "Display",
+        "Name": "DisplayPerson",
+        "EmployeeID": "DI_01",
+        "Categories": [
+            {
+                "Id": 5,
+                "CategoryId": "2",
+                "CategoryName": "Cardology",
+                "SubCategories": [
+                    {
+                        "Id": 6,
+                        "SubCategoryId": "1",
+                        "SubCategoryName": "X RAY",
+                        "Counters": [
+                            {
+                                "Id": 8,
+                                "CounterId": "2",
+                                "CounterName": "Counter 2"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "UserId": "A19A79",
+        "UserType": "MIS",
+        "Name": "MISPerson",
+        "EmployeeID": "MI_01",
+        "Categories": [
+            {
+                "Id": 7,
+                "CategoryId": "2",
+                "CategoryName": "Cardology",
+                "SubCategories": [
+                    {
+                        "Id": 8,
+                        "SubCategoryId": "1",
+                        "SubCategoryName": "X RAY",
+                        "Counters": [
+                            {
+                                "Id": 10,
+                                "CounterId": "1",
+                                "CounterName": "Counter 1"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "UserId": "1520D4",
+        "UserType": "Receptionist",
+        "Name": "Receptionist",
+        "EmployeeID": "RC_01",
+        "Categories": [
+            {
+                "Id": 6,
+                "CategoryId": "2",
+                "CategoryName": "Cardology",
+                "SubCategories": [
+                    {
+                        "Id": 7,
+                        "SubCategoryId": "2",
+                        "SubCategoryName": "MRI",
+                        "Counters": [
+                            {
+                                "Id": 9,
+                                "CounterId": "3",
+                                "CounterName": "Counter 1"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "UserId": "0330B3",
+        "UserType": "Counter",
+        "Name": "CounterSM",
+        "EmployeeID": "CN_02",
+        "Categories": [
+            {
+                "Id": 8,
+                "CategoryId": "2",
+                "CategoryName": "Cardology",
+                "SubCategories": [
+                    {
+                        "Id": 9,
+                        "SubCategoryId": "1",
+                        "SubCategoryName": "X RAY",
+                        "Counters": [
+                            {
+                                "Id": 11,
+                                "CounterId": "1",
+                                "CounterName": "Counter 1"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]
+
+
+https://localhost:44363/api/Account/UserPrevilege/get/{userId}?userId=0330B3
+Response
+{
+    "UserId": "0330B3",
+    "UserType": "Counter",
+    "Name": "CounterSM",
+    "EmployeeID": "CN_02",
+    "Categories": [
+        {
+            "Id": 8,
+            "CategoryId": "2",
+            "CategoryName": "Cardology",
+            "SubCategories": [
+                {
+                    "Id": 9,
+                    "SubCategoryId": "1",
+                    "SubCategoryName": "X RAY",
+                    "Counters": [
+                        {
+                            "Id": 11,
+                            "CounterId": "1",
+                            "CounterName": "Counter 1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
+
+
+DELETE--https://localhost:44363/api/Account/deleteUserPrevilege/{userId}
+

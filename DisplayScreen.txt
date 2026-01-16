@@ -1,0 +1,47 @@
+https://localhost:44363/api/Display/display/screen/categorywise?categoryId=&subCategoryId=
+Response
+
+
+{
+    "Status": "Success",
+    "Categories": [
+        {
+            "CategoryId": 2,
+            "CategoryName": "Cardiolog",
+            "SubCategories": [
+                {
+                    "SubCategoryId": 1,
+                    "SubCategoryName": "X RAY",
+                    "Counters": [
+                        {
+                            "CounterId": 1,
+                            "CounterName": "Counter 2",
+                            "Token": "T-102",
+                            "Status": "Running",
+                            "UpdatedOn": "2025-11-25T14:32:50.77"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "CategoryId": 13,
+            "CategoryName": "OOOOOOPPD",
+            "SubCategories": [
+                {
+                    "SubCategoryId": 5,
+                    "SubCategoryName": "OPPPD_1",
+                    "Counters": [
+                        {
+                            "CounterId": 5,
+                            "CounterName": "CCC2",
+                            "Token": "T-101",
+                            "Status": "cancle",
+                            "UpdatedOn": "2025-11-25T14:30:09.187"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,42 @@
+SuperAdmin(1)
+{
+  "Username": "Utkal_Hospital24",
+  "Password": "Utkal_Hospital@24"
+}
+-------------------------------------------------------------------------
+Admin(2)
+{
+  "Username": "Admin024",
+  "Password": "Admin@04"
+}
+-------------------------------------------------------------------------------
+Counter(3)
+{
+   "Username": "CounterPerson12",
+  "Password": "CounterPerson@12"
+}
+-------------------------------------------------------------------------------
+Display(4)
+{
+   "Username": "DisplayPerson1",
+  "Password": "DisplayPerson@1"
+}
+-------------------------------------------------------------------------------
+MIS(5)
+{
+  "Username": "MISPerson1",
+  "Password": "MISPerson@1"
+}
+-------------------------------------------------------------------------------
+Receptionist(6)
+{
+
+  "Username": "Receptionist1",
+  "Password": "Receptionist@1"
+
+}
+
+
+
+
+Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6IjdEODRFRSIsIm5iZiI6MTc2MzcyMzUxMCwiZXhwIjoxNzYzNzI3MTEwLCJpYXQiOjE3NjM3MjM1MTB9.twTK1ufuN7RyxxF0jEuOF-HQIUlBVEQ35Uw5koCE3II
