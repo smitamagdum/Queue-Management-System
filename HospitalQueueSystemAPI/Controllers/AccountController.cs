@@ -51,7 +51,7 @@ namespace HospitalQueueSystemAPI.Controllers
         {
             try
             {
-
+                //Super Admin Regisrtation Process
                 HttpResponseMessage response = Request.CreateResponse(HttpStatusCode.Created);
                 if (val == null)
                     return Task.FromResult(Request.CreateErrorResponse(HttpStatusCode.BadRequest, "Please fill all the Details"));
